@@ -1,94 +1,59 @@
-# Permafrost-GPR-Connectivity
-Research codes and reproducibility materials for evaluating electromagnetic observability, algorithmic recoverability, hydraulic significance and thermal sensitivity of subsurface connectivity in permafrost using ground-penetrating radar.
 # Permafrost GPR Connectivity
 
 ## Overview
 
-This repository contains the research codes, numerical modelling frameworks, processing workflows, statistical analyses and figure-generation scripts developed to investigate the capabilities and limitations of ground-penetrating radar (GPR) for characterising subsurface connectivity in permafrost environments.
+This repository contains Python scripts used to generate the publication figures for a study investigating the electromagnetic observability, algorithmic recoverability and hydraulic significance of subsurface connectivity in permafrost environments.
 
-The study integrates dual-frequency field GPR observations from the Yellow River source region of the Qinghai-Tibet Plateau with controlled electromagnetic simulations, connectivity recovery experiments, hydraulic modelling and conductive thermal simulations.
+The study integrates dual-frequency ground-penetrating radar (GPR) observations from the Yellow River source region of the Qinghai-Tibet Plateau with controlled electromagnetic simulations, connectivity recovery experiments, hydraulic modelling and conductive thermal simulations.
 
-The central objective is to distinguish electromagnetic sensitivity, algorithmic recoverability and hydraulic significance, rather than assuming that radar-derived structural continuity directly represents hydraulically connected thaw pathways.
+## Repository contents
 
-## Research components
+The repository contains 18 Python scripts supporting the generation of 12 main figures and 14 supplementary figures covering:
 
-- Dual-frequency GPR data processing and quality assessment.
-- Electromagnetic velocity estimation and resolution analysis.
-- Finite-difference time-domain (FDTD) electromagnetic simulations.
-- Synthetic geometry generation and connectivity analysis.
-- Waveform distinguishability and noise sensitivity experiments.
-- Conventional and machine learning-based connectivity recovery.
-- Geometry-independent classification and permutation testing.
-- Spatially blocked field validation.
-- Hydraulic conductivity modelling and boundary-condition sensitivity.
-- Conductive thermal modelling and mesh-refinement experiments.
-- Statistical uncertainty quantification and numerical verification.
+- Study area, acquisition geometry and field GPR observations.
+- Signal quality assessment and preprocessing.
+- Electromagnetic velocity estimation and spatial resolution.
+- Numerical model validation and grid convergence.
+- Synthetic geometries and waveform distinguishability.
+- Connectivity recovery and machine learning classification.
+- Geometry-independent validation and permutation testing.
+- Spatially blocked field analysis.
+- Hydraulic conductivity and boundary-condition sensitivity.
+- Thermal sensitivity and mesh-refinement experiments.
 
-## Repository structure
+The scripts are organised according to the figure numbering of the accompanying manuscript.
 
-| Directory or file | Description |
-|---|---|
-| `original_project/` | Original scientific workflows, source codes, configurations, tests and numerical results |
-| `analysis/` | Additional experiments, corrected analyses and independent numerical verification |
-| `publication/` | Main and supplementary figure-generation scripts and table-generation workflows |
-| `docs/` | Reproducibility instructions, validation reports and methodological documentation |
-| `rebuild_publication.py` | Automated reconstruction of manuscript figures and tables |
-| `requirements-publication.txt` | Dependencies for publication graphics and statistical analyses |
-| `requirements-scientific.txt` | Dependencies for scientific computations |
-| `verify_archive.py` | Source-code syntax and repository integrity verification |
-| `MANIFEST.sha256` | File integrity checksums |
-| `CITATION.cff` | Software citation metadata |
+## Software requirements
 
-## Installation
+The figure-generation scripts primarily use Python and the following scientific libraries:
 
-Python 3.12 is recommended. The required dependencies can be installed using:
+- NumPy
+- SciPy
+- Pandas
+- Matplotlib
+- Pillow
 
-```bash
-pip install -r requirements-scientific.txt
-```
+## Data and reproducibility
 
-For figure generation and archived-data statistical analyses only:
+This repository is a publication figure-code archive. It contains the scripts used to construct and visualise the scientific results. Large raw GPR datasets, intermediate numerical outputs, simulation archives and external source files are not included.
 
-```bash
-pip install -r requirements-publication.txt
-```
-
-## Reproducing figures and tables
-
-The revised manuscript figures and supplementary tables can be generated using:
-
-```bash
-python rebuild_publication.py --output build
-```
-
-Instructions for reproducing individual experiments and identifying their corresponding manuscript figures and tables are provided in the `docs/` directory.
-
-## Scientific verification
-
-The repository includes geometry-duplication audits, independent classification tests, permutation controls, hydraulic mesh-refinement checks and thermal statistical verification. Numerical results and diagnostic outputs are retained to facilitate independent assessment of the reported findings.
-
-## Data availability and reproducibility limitations
-
-The repository includes the available scientific source codes, model configurations, derived numerical results, statistical analyses and publication-generation scripts. Large raw GPR datasets, processed radar arrays, full electromagnetic wavefield caches and certain original benchmark outputs are not bundled.
-
-The documented validation distinguishes reproduced numerical analyses from archived simulation outputs and full simulations that have not been independently rerun. Further details are provided in `docs/MISSING_INPUTS.md` and `docs/VALIDATION_REPORT.md`.
+Researchers interested in additional data, numerical modelling codes, input configurations, processing workflows or further methodological details are encouraged to contact the corresponding author. Additional materials may be provided upon reasonable request, subject to applicable data-sharing permissions.
 
 ## Citation
 
-If you use the codes, methodologies or numerical results provided in this repository, please cite the associated research article and the corresponding archived software release.
+If you use these scripts or the associated methodologies in your research, please cite the accompanying research article and the corresponding Zenodo software release.
 
-Citation metadata are provided in `CITATION.cff`. A permanent Zenodo DOI will be added following the official software release.
+The permanent DOI will be provided following the official archival release.
 
-## Licence
-
-The software licence will be specified following final author approval. Third-party materials remain subject to their respective licences and redistribution conditions.
-
-## Correspondence
+## Contact
 
 **Dr Ibrar Iqbal**  
+Associate Professor  
 College of Earth Sciences  
 Guilin University of Technology, China
 
-## Acknowledgements
+For any questions regarding the codes, datasets, experimental design, numerical implementations, reproducibility or potential research collaborations, please feel free to contact the author directly or open an issue through this GitHub repository.
 
-This repository is maintained to promote scientific transparency, reproducibility and further research into geophysical characterisation of permafrost systems.
+## Research transparency
+
+This repository has been established to promote scientific transparency, facilitate methodological evaluation and support further research into the geophysical characterisation of permafrost systems.
